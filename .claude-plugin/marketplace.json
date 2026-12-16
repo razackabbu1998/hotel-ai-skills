@@ -1,0 +1,20 @@
+{
+  "name": "hospitalityos-hotel-ai-skills",
+  "owner": {
+    "name": "HospitalityOS",
+    "url": "https://hospitalityos.tech"
+  },
+  "metadata": {
+    "description": "Enterprise-grade AI skills for hotel operations teams",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hotel-intelligence-suite",
+      "description": "10 purpose-built AI skills for hotel operations — revenue management, forecasting, P&L analysis, labor optimization, reputation intelligence, and more",
+      "source": "./hotel-intelligence-suite",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
